@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: rgb(0, 0, 0);
+}
+
+.hero-image {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("banner.JPG");
+  height: 30%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.hero-text {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 10px;
+    border-radius: 12px;
+    background-color: rgb(255, 255, 255);
+}
+
+.menu a {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 12px 25px;
+    text-decoration: None;
+    border-radius: 6px;
+    transition: background-color paleturquoise 0.3s ease, color rgb(255, 255, 220) 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: rgb(255, 255, 255);
+    color: rgb(255, 73, 182);
+    font-weight: bold;
+}
+
+
+.carousel {
+  margin: 24px auto;
+  width: 100%;
+  display: flex;
+  overflow-x: auto;
+  gap: 0.5em;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  animation: spin 15s infinite linear;
+  padding-right: 0.5em;
+}
+
+.card img {
+  width: 300px;
+  height: 200px;
+  display: block;
+}
+
+.card {
+  flex: 0 0 5em;
+  padding: 0.5em;
+  align-content: center;
+}
+
+@keyframes spin {
+  from {translate: 0;}
+  to {translate: -100%;}
+}
+
+.row {
+  margin: 24px auto;
+  display: flex;
+  justify-content: space-between;
+  max-width: 1000px;
+  justify-content: center;
+  align-items: center;
+  gap: 25px
+}
+
+.p1 {
+  color: rgb(255, 255, 255);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+hr {
+  height: 2px;
+  background-color: white;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+.b1 {
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-size: 18px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    display: block;
+    margin: 16px auto;
+    cursor: pointer;
+}
+
+footer {
+  font-style: italic;
+  text-align: center;
+  color: white;
+}
+
+button {
+    background-color:rgb(255, 73, 182);
+    border-radius: 20px;
+    color:black;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+
+.formss {
+    width: 440px;
+    background-color:rgb(255, 255, 255);
+    border-radius: 12px;
+    padding: 20px;
+    width: 60%;
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: left;
+    border: 10px solid rgb(255, 73, 182);
+}
+
+.hh {
+    color: black;
+}
+
+</style>
+
+<link rel="icon" type="image/x-icon" href="logo.png">
+
+</head>
+
+<body>
+
+<div class="hero-image">
+  <div class="hero-text">
+    <h1 style="font-size:50px">Baila Rosa</h1>
+    <p><i>Colegio de Santa Rosa Makati's Dance Troupe</i></p>
+  </div>
+</div>
+
+        <nav class="menu">
+            <a href="bailarosa.html">Home</a>
+            <a href="aboutbr.html">About Baila</a>
+            <a href="gallerybr.html">Our Gallery</a>
+            <a href="contactbr.html">Contact Us</a>  
+        </nav>
+<br>
+
+<div class="formss">
+        <h1 class="hh">REGISTRATION FORM :</h1>
+
+                                            <form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="ad1ff358-6c92-4794-bd4c-efba832c266d">
+
+        <form action="name" method="post">
+            <label for="name">Name :</label>
+        <input type="text" id="name" required>
+        <br>
+        <br>
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+        <div class="form-group">
+        <br>
+        <label>Enter Password :</label>
+        <input type="password" required>
+        <br>
+        <h4>Grade Level</h4>
+    <input type="radio" name="grade" value="Grade 7">
+    <label>Grade 7</label>
+            <br>
+        <input type="radio" name="grade" value="Grade 8">
+     <label>Grade 8</label>
+             <br>
+         <input type="radio" name="grade" value="Grade 9">
+      <label>Grade 9</label>
+              <br>
+          <input type="radio" name="grade" value="Grade 10">
+       <label>Grade 10</label>
+       </div>
+<div class="form-group1">
+       <h4>Gender</h4>
+    <input type="radio" name="gender" value="Female">
+    <label>Female</label>
+            <br>
+        <input type="radio" name="gender" value="Male">
+    <label>Male</label>
+            <br>
+        <input type="radio" name="gender" value="Prefer not to say">
+    <label>Prefer not to say</label>
+    </div>
+                <br>
+                <br>
+        <label for="message">Send a Message :</label>
+        <textarea id="message" name="message" required></textarea>
+        <br>
+        <br>
+        <button type="submit">Submit Form</button>
+        <button type="reset">Clear Form</button>
+    </form></div>
+
+<br>
+       <hr>
+        <div class="carousel">
+        <div class="group">
+          <div class="card"><img src="scr1.JPG"></div>
+          <div class="card"><img src="scr2.JPG"></div>
+          <div class="card"><img src="scr3.JPG"></div>
+          <div class="card"><img src="scr4.JPG"></div>
+          <div class="card"><img src="scr5.JPG"></div>
+</div>
+
+      <div aria-hidden class="group">
+          <div class="card"><img src="scr1.JPG"></div>
+          <div class="card"><img src="scr2.JPG"></div>
+          <div class="card"><img src="scr3.JPG"></div>
+          <div class="card"><img src="scr4.JPG"></div>
+          <div class="card"><img src="scr5.JPG"></div>
+        </div>
+      </div>
+<hr><br>
+        <footer>
+    <small>
+      Coach Jen Real<br>
+      Contact Number : + 63 09062379555<br>
+      Address : 6321 Estrella St., Guadalupe Viejo,<br>
+      Makati City, 1211 Metro Manila
+    </small>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: rgb(0, 0, 0);
+}
+
+.hero-image {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("banner.JPG");
+  height: 30%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.hero-text {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 10px;
+    border-radius: 12px;
+    background-color: rgb(255, 255, 255);
+}
+
+.menu a {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 12px 25px;
+    text-decoration: None;
+    border-radius: 6px;
+    transition: background-color paleturquoise 0.3s ease, color rgb(255, 255, 220) 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: rgb(255, 255, 255);
+    color: rgb(255, 73, 182);
+    font-weight: bold;
+}
+
+.p1 {
+  color: rgb(255, 255, 255);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+hr {
+  height: 2px;
+  background-color: white;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+.carousel {
+    width: 100%;
+    overflow-x: auto;
+    margin: 24px auto;
+    display: flex;
+    gap: 0.3em;
+    scroll-behavior: smooth;
+    anchor-name: --carousel;
+}
+
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    flex: 0 0 10em;
+    height: 12em;
+    padding: 0.3em;
+    align-content: center;
+}
+
+.card img{
+    height: 200px;
+    width: 300px;
+}
+
+footer {
+  font-style: italic;
+  text-align: center;
+  color: white;
+}
+
+</style>
+
+<link rel="icon" type="image/x-icon" href="logo.png">
+
+</head>
+
+<body>
+
+<div class="hero-image">
+  <div class="hero-text">
+    <h1 style="font-size:50px">Baila Rosa</h1>
+    <p><i>Colegio de Santa Rosa Makati's Dance Troupe</i></p>
+  </div>
+</div>
+
+        <nav class="menu">
+            <a href="bailarosa.html">Home</a>
+            <a href="aboutbr.html">About Baila</a>
+            <a href="gallerybr.html">Our Gallery</a>
+            <a href="contactbr.html">Contact Us</a>  
+        </nav>
+<br>
+
+<h1>OUR GALLERY :</h1>
+<br>
+
+<center><p class="p1"><i>UDO Nationals '26</i></p>
+
+<div class="carousel">
+    <div class="card"><img src="g1.jpg"></div>
+    <div class="card"><img src="g2.JPG"></div>
+    <div class="card"><img src="g3.JPG"></div>
+    <div class="card"><img src="g4.JPG"></div>
+    <div class="card"><img src="g5.JPG"></div>
+    <div class="card"><img src="g6.JPG"></div>
+</div>
+
+<p class="p1">ODS 25th Anniversary</p>
+
+<div class="carousel">
+    <div class="card"><img src="g8.jpg"></div>
+    <div class="card"><img src="g9.JPG"></div>
+    <div class="card"><img src="g10.JPG"></div>
+    <div class="card"><img src="g11.JPG"></div>
+    <div class="card"><img src="g12.JPG"></div>
+    <div class="card"><img src="g13.JPG"></div>
+</div>
+
+      <hr><br>
+        <footer>
+    <small>
+      Coach Jen Real<br>
+      Contact Number : + 63 09062379555<br>
+      Address : 6321 Estrella St., Guadalupe Viejo,<br>
+      Makati City, 1211 Metro Manila
+    </small>
+  </footer>
+
+</center>
+
+</body>
+</html>
